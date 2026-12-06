@@ -2,6 +2,11 @@
 
 All notable changes to rsg-prison. Newest first.
 
+## 3.5.1
+
+### Fixes
+- `rsg-medic:client:revive` handler is now registered with `RegisterNetEvent`, fixing "event was not safe for net" when a revive is triggered from the server.
+
 ## 3.5.0
 
 ### Features

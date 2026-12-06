@@ -100,7 +100,7 @@ local function reapplyPrisonClothes()
     end)
 end
 
-AddEventHandler('rsg-medic:client:revive', reapplyPrisonClothes)
+RegisterNetEvent('rsg-medic:client:revive', reapplyPrisonClothes)
 
 ---------------------------------
 -- prison zone (return escapees)
