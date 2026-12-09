@@ -42,7 +42,7 @@ Guard services: water and bread rations, bail, collecting leftover property. Pri
 | `client/npcs.lua` | client | Guard NPC streaming and its rsg-target options |
 | `client/labour.lua` | client | Work site targets and the work animation |
 | `html/` | NUI | Countdown HUD (`index.html`, `style.css`, `script.js`) |
-| `locales/*.json` | shared | `en`, `de`, `el`, `es`, `fr`, `it`, `ja`, `nl`, `pl`, `pt-br`, `ro`, `ru` |
+| `locales/*.json` | shared | `en`, `de`, `el`, `es`, `fr`, `it`, `ja`, `nl`, `pl`, `pt-br`, `ro`, `ru`, `zh-cn`, `zh-tw` |
 
 Load order matters: `config.lua` then `shared/zone.lua`; `client/client.lua` defines the global `PrisonIsPrisoner()` used by `npcs.lua` and `labour.lua`.
 
